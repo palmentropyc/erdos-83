@@ -1,0 +1,13 @@
+(3): 1980 random up-sets and all S_r, n <= 9; equality for S_(q-1) in 12 cases with n+t even
+control: with q/(t+q) in place of lambda it fails in all 12 cases
+Theorem 1: 19 triples (n,t,k), n <= 6, compared with the definition; S_q is not largest in 4 of them
+Theorem 2: 2554 pairs (n,t), t <= 40; 497 of them with n+t odd, q >= t (S_(q-1) is larger one size below)
+Theorem 2(b): the sign (5) is right in all cases with n+t odd; S_q is largest among the S_r at size m for 780 pairs with q <= t-1
+control: for q = 3t the criterion fails at this size in 78 cases
+k*(n,t): bounds from S_r and from Theorem 1 agree with each other for 518 pairs, n <= 80, t <= 8; they are equal for 77
+control: with the factor 4 the bounds contradict each other in 61 cases
+n=100 t=2: 55 <= k* <= 59;  log n = 4.61, (2k-n)^2/n = 1.00 .. 3.24;  (n+t)/2+sqrt(n log n) = 72.5
+n=100 t=5: 54 <= k* <= 57;  log n = 4.61, (2k-n)^2/n = 0.64 .. 1.96;  (n+t)/2+sqrt(n log n) = 74.0
+n=400 t=2: 213 <= k* <= 221;  log n = 5.99, (2k-n)^2/n = 1.69 .. 4.41;  (n+t)/2+sqrt(n log n) = 250.0
+n=400 t=5: 209 <= k* <= 216;  log n = 5.99, (2k-n)^2/n = 0.81 .. 2.56;  (n+t)/2+sqrt(n log n) = 251.5
+OK criterion
