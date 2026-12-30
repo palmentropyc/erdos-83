@@ -61,7 +61,7 @@ We use it for the smallest possible value `p_0 = q/(t+2q-1)`. Then `p_0/(1-p_0) 
 
 So `|S_q|-|U| = |S_q∖U|-|U∖S_q| ≥ Σ_{A∈S_q∖U} (1-λ^{|A|-M})`. The sets with `M` elements contribute 0, and all sets with more than `M` elements are in `S_q`. ∎ (Theorem 18 of the 2002 paper with the weights named in section 1 gives (3) directly.)
 
-For even `n+t` there is equality in (3) for `U = S_{q-1}`: the members of `S_{q-1}∖S_q` have exactly `m-1 = M` elements, and by the same corollary `S_{q-1}` is optimal for `p_0`, too.
+For even `n+t` there is equality in (3) for `U = S_{q-1}`: the members of `S_{q-1}∖S_q` have exactly `m-1 = M` elements, and `S_{q-1}` is optimal for `p_0`, too. This follows from the formula in the same corollary, which gives the maximum at `p_0` both as `μ_{p_0}(S_{q-1})` and as `μ_{p_0}(S_q)`. (It can also be checked directly: `μ_p(S_q) - μ_p(S_{q-1})` is `p^{t+q-1}(1-p)^q` times `C(t+2q-2,t+q-2) p - C(t+2q-2,t+q-1)(1-p)`, which is zero exactly for `p/(1-p) = q/(t+q-1)`, that is for `p = p_0`.) Only the formula is needed here. The last item of the list in Corollary 2.3 of the arXiv version, on the families that attain the maximum at `p = (r+1)/(t+2r+1)`, names `F_{t,r}` and `F_{t,r-1}`; this looks like a misprint for `F_{t,r}` and `F_{t,r+1}`.
 
 ## 3. Proof of Theorem 1
 
